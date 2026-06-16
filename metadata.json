@@ -1,0 +1,6 @@
+{
+  "name": "Premium Modern Designer Portfolio",
+  "description": "An animated, visually stunning, dark-light mixed modern designer portfolio website with polished hover interactions, glowing gradients, and smooth slide reveals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

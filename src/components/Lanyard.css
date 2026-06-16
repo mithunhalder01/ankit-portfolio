@@ -1,0 +1,12 @@
+.lanyard-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: none; /* Prevents viewport scrolling on mobile drag touch */
+  width: 100%;
+}
+@media (min-width: 1024px) {
+  .lanyard-container {
+    max-width: 380px;
+  }
+}
